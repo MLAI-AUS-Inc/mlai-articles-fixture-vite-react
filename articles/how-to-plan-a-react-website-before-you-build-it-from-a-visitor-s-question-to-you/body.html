@@ -1,0 +1,42 @@
+<h2>Quick answers</h2>
+<h3>Where should the enquiry form go?</h3>
+<p>For the tutor’s site, put a short form below the lesson list. Repeat the selected lesson’s name above the first field so a parent on a phone can check it without scrolling back.</p>
+<h3>Which part of the sketch should become a reusable component?</h3>
+<p>Lesson listings that share a layout can use the same LessonCard component. Each lesson supplies its own title, location and price, so changing a fee means editing that lesson’s data.</p>
+<h3>How will an enquiry reach the tutor?</h3>
+<p>The lesson page can use static hosting. Choose a service or server to receive the form submission, then test delivery. For example, send one test enquiry and check the tutor’s inbox for the selected lesson, the parent’s email address and their question.</p>
+<h2>What should one visitor be able to do?</h2>
+<p>Before you open your code editor, write down what a visitor should be able to do. For example, a maths tutor might want a parent to find a suitable lesson for their child, see its price in Australian dollars and ask about a place.</p>
+<p>Sketch the shortest path from arriving on the site to completing that task. Use it to decide which parts of the page to build as React components and which tools you’ll need. You can do this on paper before writing JSX, the HTML-like markup commonly used to describe what React displays.</p>
+<p>For the tutor’s site, the task ends when the parent sends an enquiry. The tutor can confirm availability in their reply. Leave the live calendar out of the first version unless you decide parents should be able to book a time on the site.</p>
+<h2>Sketch the page with the words visitors will see</h2>
+<p>Draw the lessons page as a narrow phone screen. Start each listing with the year level and subject, then show where the lesson is held, what it costs and how to enquire. With the location and price beside the lesson, a parent doesn’t have to look for them on an About page or a separate price list.</p>
+<h3>Does the enquiry need its own page?</h3>
+<p>A separate enquiry page gives you a link you can share directly, but it still needs to show which lesson the parent chose. For this short path, put the form below the lesson list on the same page.</p>
+<p>Draw an arrow from “Ask about this lesson” to the form. Write the selected lesson’s name directly above the first field so the parent can check it even when the listing has scrolled out of view.</p>
+<p><img src="./pictures/hand-sketching-a-mobile-tutoring-page-with-year-level-subjec.jpg" alt="Hand sketching a mobile tutoring page with year level, subject, location, price and enquiry details" /></p>
+<h2>Mark the parts of the sketch that React can reuse</h2>
+<p>Draw a box around the lesson list and another around the enquiry form. Each box marks a possible React component: a piece of the interface with its own appearance and logic. Inside the list, draw a smaller box around a listing. This is nesting: the list component contains the listing component.</p>
+<p>Add another lesson to the sketch. If the listings show the same kinds of information in the same order, plan a shared component called LessonCard. Write its inputs beside the box: lesson title, location and price. React calls these inputs props. The list passes each lesson’s values to the card, which displays them in the same layout.</p>
+<p>Imagine the tutor raises the fee for a particular lesson. You’d edit that lesson’s data. If the tutor wants every price to appear above the location, you’d change the shared card. The introductory sentence can stay in the page itself if that’s the only place it appears.</p>
+<h2>Decide what happens when a parent asks about a lesson</h2>
+<p>The published price is content. The lesson a parent selects is state: information React remembers as the parent uses the page. If the list and the form both need that selection, keep it in the page component that contains them. The form can then show the lesson the parent chose in the list.</p>
+<p>Ask for what the tutor needs to reply, such as the parent’s email address and their question. Include the selected lesson in the submission so the parent doesn’t have to type it again. A React form alone doesn’t deliver the message. Mark where the enquiry should end up, such as the tutor’s inbox.</p>
+<p>Mark the possible outcomes on the sketch. While the form shows “Sending…”, keep the lesson name and the parent’s draft visible. Show “Enquiry sent” only after the receiving service accepts the submission. Don’t say “Lesson booked”: no place has been reserved. If the send fails, keep the draft and let the parent retry.</p>
+<h2>Choose a React setup that fits the plan</h2>
+<p>The React docs recommend starting a new React website with a framework. The frameworks they recommend can generate the lesson page files ahead of time. A static host serves those files when someone visits, so you don’t need to run your own application server to display the page.</p>
+<p>Choose a host for the lesson page and decide where the form will send enquiries: to a form service or to your own server. If you write your own code to receive submissions, choose somewhere that can run it. A host that only serves files can’t run that code.</p>
+<p>A plain Vite React starter is an option if you’re learning React or if the available frameworks don’t fit a specific requirement. Vite prepares the site files for hosting. You’ll need to arrange a receiver for enquiries yourself. If you add pages later, you’ll also need to choose how to handle routing: which page visitors see at each URL.</p>
+<h2>Test the sketch, then follow an enquiry to the inbox</h2>
+<p>Hand someone the phone-sized sketch without explaining it. Ask them to choose a maths lesson, find its price and show you how they’d enquire. Cover the listing and ask which lesson the form is for. If they hesitate, make the lesson name clearer or more prominent and test the sketch again before writing JSX.</p>
+<p>Once they can follow the sketch unaided, build the enquiry path for the lesson they chose. Send a test enquiry. Check that “Enquiry sent” appears only after the receiving service accepts it, then check the tutor’s inbox for the correct lesson, reply address and question. Test a failed submission too: the parent should be able to retry without losing their draft. Add more listings once those checks pass.</p>
+<p><img src="./pictures/phone-sized-sketch-of-a-maths-lesson-listing-with-a-price-an.jpg" alt="Phone sized sketch of a maths lesson listing with a price and enquiry form on a tutor’s desk beside a laptop." /></p>
+<h2>Sources</h2>
+<ul>
+<li><a href="https://react.dev/learn/creating-a-react-app">Creating a React App</a></li>
+<li><a href="https://www.freecodecamp.org/news/portfolio-app-using-react-618814e35843/">How to create your portfolio website using React.js</a></li>
+<li><a href="https://react.dev/learn">Quick Start</a></li>
+<li><a href="https://legacy.reactjs.org/docs/introducing-jsx.html">Introducing JSX</a></li>
+<li><a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Frameworks_libraries/React_getting_started">Getting started with React - Learn web development | MDN</a></li>
+<li><a href="https://www.netguru.com/blog/building-website-with-react">How to build a website with React: Stack, setup and SEO</a></li>
+</ul>
