@@ -1,0 +1,25 @@
+{
+  "title": "How to plan a React website before you build it: from a visitor’s question to your first page",
+  "seo_title": "How to plan a React website before you build it",
+  "description": "Use a tutor’s enquiry site as an example: sketch the lesson listing, decide which React components to reuse and plan how a parent’s message will reach the tutor.",
+  "date": "2026-12-25",
+  "updated": "",
+  "author": {
+    "bio": "",
+    "link": "",
+    "name": "Sam Donegan",
+    "role": "Founder",
+    "picture": ""
+  },
+  "main": {
+    "alt": "A tutor and colleague lean over a sketch of their React site, pointing to the lesson list and parent enquiry form.",
+    "url": "./pictures/a-tutor-and-colleague-lean-over-a-sketch-of-their-react-site.jpg",
+    "name": "a-tutor-and-colleague-lean-over-a-sketch-of-their-react-site.jpg",
+    "type": "image/jpeg",
+    "bytes": 128062,
+    "width": 1200,
+    "height": 630,
+    "sha256": "2f9e5be2a48f96584a76a97a0599f94eab745eabe0e22696db9fd40b74ad2b70",
+    "caption": ""
+  }
+}
